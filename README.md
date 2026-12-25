@@ -44,11 +44,13 @@ Currently building my foundations and documenting my learning journey here.
 
 ## Planned Projects
 
-| Binary Arithmetic Visualizer 
-| Digital Logic Gate Simulator 
-| 4-bit Adder and Subtractor
-| 8-bit ALU using Verilog 
-| Traffic Light Controller
+| Project | Status |
+|---------|--------|
+| Binary Arithmetic Visualizer | Planned |
+| Digital Logic Gate Simulator | Planned |
+| 4-bit Adder and Subtractor | Planned |
+| 8-bit ALU using Verilog | Planned |
+| Traffic Light Controller | Planned |
 
 ## 🚀 Career Goal
 
