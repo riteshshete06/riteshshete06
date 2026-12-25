@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hi, I'm Ritesh Shete 
 
-<!--
-**riteshshete06/riteshshete06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical Engineering Student | GCOE Jalgaon | Class of 2028
 
-Here are some ideas to get you started:
+I'm an electrical engineering student exploring the world of
+semiconductors, digital electronics and VLSI design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm particularly interested in understanding how digital hardware
+works, from individual transistors to complete processors.
+
+Currently building my foundations and documenting my learning journey here.
+
+---
+
+##  Currently Learning
+
+- Semiconductor Physics
+- MOSFETs and CMOS Technology
+- Digital Electronics
+- Binary Arithmetic and Number Systems
+- Git and GitHub
+
+##  Learning Roadmap
+
+-  Semiconductor Fundamentals
+-  CMOS Inverter Fundamentals
+-  Signed and Unsigned Binary Arithmetic
+-  Combinational Circuits
+-  Sequential Circuits
+-  Verilog HDL
+-  RTL Design
+-  FPGA Development
+-  SystemVerilog
+-  Design Verification
+-  Computer Architecture
+
+##  Areas of Interest
+
+- VLSI Design
+- Digital IC Design
+- RTL Design and Verification
+- Embedded Systems
+- Semiconductor Technology
+
+## Planned Projects
+
+| Binary Arithmetic Visualizer 
+| Digital Logic Gate Simulator 
+| 4-bit Adder and Subtractor
+| 8-bit ALU using Verilog 
+| Traffic Light Controller
+
+## 🚀 Career Goal
+
+To become a skilled VLSI engineer with strong fundamentals
+in digital hardware design and verification.
+
+---
+
+Learning from the transistor level, one circuit at a time.
